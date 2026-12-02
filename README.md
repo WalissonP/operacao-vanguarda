@@ -90,7 +90,8 @@ operacao-vanguarda/
 │   └── estilo.css      # Estilização responsiva em tela cheia, animações e layout dos painéis
 ├── js/
 │   └── jogo.js         # Engine 2D: Loop principal, física, IA, renderização Canvas e Web Audio
-└── README.md           # Documentação do projeto```
+└── README.md           # Documentação do projeto
+```
 
 ---
 
