@@ -90,4 +90,10 @@ operacao-vanguarda/
 │   └── estilo.css      # Estilização responsiva em tela cheia, animações e layout dos painéis
 ├── js/
 │   └── jogo.js         # Engine 2D: Loop principal, física, IA, renderização Canvas e Web Audio
-└── README.md           # Documentação do projeto
+└── README.md           # Documentação do projeto```
+
+---
+
+## 🤖 Uso de Inteligência Artificial
+
+Foi utilizado o Gemini durante o desenvolvimento para apoiar na revisão de lógica, ajustes de movimentação, colisões e animações no js/jogo.js, além de auxiliar na depuração de comportamentos durante os testes e na organização da documentação, com revisão e integração feitas no projeto.
